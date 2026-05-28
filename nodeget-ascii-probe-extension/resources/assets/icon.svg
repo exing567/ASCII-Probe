@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="ASCII Probe">
+  <rect width="128" height="128" fill="#050505"/>
+  <path d="M18 24h92v80H18z" fill="none" stroke="#d8dee9" stroke-width="6"/>
+  <path d="M30 45l18 19-18 19M56 84h34" fill="none" stroke="#58a6ff" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

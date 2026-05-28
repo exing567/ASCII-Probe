@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>XJJ ASCII Probe</title>
+    <link rel="stylesheet" href="./assets/style.css">
+  </head>
+  <body>
+    <header class="terminal-header">
+      <pre class="ascii-header" data-header>root@nodeget:/monitoring# watch nodeget-status</pre>
+    </header>
+    <main class="shell">
+      <pre class="ascii-block" data-status></pre>
+      <section class="node-grid" data-node-grid aria-label="Probe nodes"></section>
+      <pre class="ascii-block event-block" data-event-log></pre>
+    </main>
+    <footer class="shell-footer">NodeGet ASCII Probe Extension</footer>
+    <script src="./assets/main.js" type="module"></script>
+  </body>
+</html>

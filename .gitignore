@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+*.log
+config.local.json
+*.pem
+*.key
+*.crt
+*.env

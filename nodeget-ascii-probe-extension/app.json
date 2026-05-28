@@ -1,0 +1,75 @@
+{
+  "name": "xjj-ascii-probe",
+  "icon": "assets/icon.svg",
+  "routes": [
+    {
+      "type": "global",
+      "name": "ASCII Probe",
+      "icon": "assets/route-icon.svg",
+      "entry": "index.html"
+    },
+    {
+      "type": "node",
+      "name": "ASCII Node Details",
+      "icon": "assets/route-icon.svg",
+      "entry": "index.html"
+    }
+  ],
+  "limits": [
+    {
+      "scopes": [
+        "global"
+      ],
+      "permissions": [
+        {
+          "static_monitoring": {
+            "read": "cpu"
+          }
+        },
+        {
+          "static_monitoring": {
+            "read": "system"
+          }
+        },
+        {
+          "static_monitoring": {
+            "read": "gpu"
+          }
+        },
+        {
+          "dynamic_monitoring_summary": "read"
+        },
+        {
+          "dynamic_monitoring": {
+            "read": "network"
+          }
+        },
+        {
+          "node_get": "list_all_agent_uuid"
+        },
+        {
+          "task": {
+            "read": "ping"
+          }
+        },
+        {
+          "task": {
+            "read": "tcp_ping"
+          }
+        },
+        {
+          "kv": {
+            "read": "metadata_*"
+          }
+        }
+      ]
+    }
+  ],
+  "version": "1.0.0",
+  "description": "ASCII-style NodeGet status and node detail dashboard. No bundled API endpoint, token, IP address, or credential.",
+  "extension_version": 1,
+  "author": "XJJ",
+  "repository": "",
+  "homepage": "",
+  "license": "MIT"
+}
